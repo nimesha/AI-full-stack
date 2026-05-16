@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/roadmapheader.tsx","./src/components/sectionblock.tsx","./src/components/skillpill.tsx","./src/components/topiccard.tsx","./src/lib/parseroadmap.ts","./src/lib/utils.ts"],"version":"5.9.3"}
